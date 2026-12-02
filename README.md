@@ -16,6 +16,7 @@ This repository serves as a personal project showcasing the problems that I've c
 | [0940-fruit-into-baskets](https://github.com/me9ded/Project_Leetcode/tree/master/0940-fruit-into-baskets) |
 | [0945-snakes-and-ladders](https://github.com/me9ded/Project_Leetcode/tree/master/0945-snakes-and-ladders) |
 | [1049-minimum-domino-rotations-for-equal-row](https://github.com/me9ded/Project_Leetcode/tree/master/1049-minimum-domino-rotations-for-equal-row) |
+| [1202-smallest-string-with-swaps](https://github.com/me9ded/Project_Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1335-maximum-candies-allocated-to-k-children](https://github.com/me9ded/Project_Leetcode/tree/master/1335-maximum-candies-allocated-to-k-children) |
 | [1350-remove-sub-folders-from-the-filesystem](https://github.com/me9ded/Project_Leetcode/tree/master/1350-remove-sub-folders-from-the-filesystem) |
 | [1353-find-resultant-array-after-removing-anagrams](https://github.com/me9ded/Project_Leetcode/tree/master/1353-find-resultant-array-after-removing-anagrams) |
@@ -102,6 +103,7 @@ This repository serves as a personal project showcasing the problems that I've c
 | [0797-rabbits-in-forest](https://github.com/me9ded/Project_Leetcode/tree/master/0797-rabbits-in-forest) |
 | [0900-reordered-power-of-2](https://github.com/me9ded/Project_Leetcode/tree/master/0900-reordered-power-of-2) |
 | [0940-fruit-into-baskets](https://github.com/me9ded/Project_Leetcode/tree/master/0940-fruit-into-baskets) |
+| [1202-smallest-string-with-swaps](https://github.com/me9ded/Project_Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/me9ded/Project_Leetcode/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1353-find-resultant-array-after-removing-anagrams](https://github.com/me9ded/Project_Leetcode/tree/master/1353-find-resultant-array-after-removing-anagrams) |
 | [1500-count-largest-group](https://github.com/me9ded/Project_Leetcode/tree/master/1500-count-largest-group) |
@@ -191,6 +193,7 @@ This repository serves as a personal project showcasing the problems that I've c
 | ------- |
 | [0474-ones-and-zeroes](https://github.com/me9ded/Project_Leetcode/tree/master/0474-ones-and-zeroes) |
 | [0868-push-dominoes](https://github.com/me9ded/Project_Leetcode/tree/master/0868-push-dominoes) |
+| [1202-smallest-string-with-swaps](https://github.com/me9ded/Project_Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1350-remove-sub-folders-from-the-filesystem](https://github.com/me9ded/Project_Leetcode/tree/master/1350-remove-sub-folders-from-the-filesystem) |
 | [1353-find-resultant-array-after-removing-anagrams](https://github.com/me9ded/Project_Leetcode/tree/master/1353-find-resultant-array-after-removing-anagrams) |
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/me9ded/Project_Leetcode/tree/master/2137-final-value-of-variable-after-performing-operations) |
@@ -320,6 +323,7 @@ This repository serves as a personal project showcasing the problems that I've c
 | [0368-largest-divisible-subset](https://github.com/me9ded/Project_Leetcode/tree/master/0368-largest-divisible-subset) |
 | [0594-longest-harmonious-subsequence](https://github.com/me9ded/Project_Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [0900-reordered-power-of-2](https://github.com/me9ded/Project_Leetcode/tree/master/0900-reordered-power-of-2) |
+| [1202-smallest-string-with-swaps](https://github.com/me9ded/Project_Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1353-find-resultant-array-after-removing-anagrams](https://github.com/me9ded/Project_Leetcode/tree/master/1353-find-resultant-array-after-removing-anagrams) |
 | [1478-maximum-number-of-events-that-can-be-attended](https://github.com/me9ded/Project_Leetcode/tree/master/1478-maximum-number-of-events-that-can-be-attended) |
 | [1851-maximum-number-of-events-that-can-be-attended-ii](https://github.com/me9ded/Project_Leetcode/tree/master/1851-maximum-number-of-events-that-can-be-attended-ii) |
@@ -376,6 +380,7 @@ This repository serves as a personal project showcasing the problems that I've c
 |  |
 | ------- |
 | [0386-lexicographical-numbers](https://github.com/me9ded/Project_Leetcode/tree/master/0386-lexicographical-numbers) |
+| [1202-smallest-string-with-swaps](https://github.com/me9ded/Project_Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/me9ded/Project_Leetcode/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1350-remove-sub-folders-from-the-filesystem](https://github.com/me9ded/Project_Leetcode/tree/master/1350-remove-sub-folders-from-the-filesystem) |
 | [2438-find-closest-node-to-given-two-nodes](https://github.com/me9ded/Project_Leetcode/tree/master/2438-find-closest-node-to-given-two-nodes) |
@@ -385,6 +390,7 @@ This repository serves as a personal project showcasing the problems that I've c
 | ------- |
 | [0407-trapping-rain-water-ii](https://github.com/me9ded/Project_Leetcode/tree/master/0407-trapping-rain-water-ii) |
 | [0945-snakes-and-ladders](https://github.com/me9ded/Project_Leetcode/tree/master/0945-snakes-and-ladders) |
+| [1202-smallest-string-with-swaps](https://github.com/me9ded/Project_Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/me9ded/Project_Leetcode/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1424-maximum-candies-you-can-get-from-boxes](https://github.com/me9ded/Project_Leetcode/tree/master/1424-maximum-candies-you-can-get-from-boxes) |
 | [3633-maximize-the-number-of-target-nodes-after-connecting-trees-i](https://github.com/me9ded/Project_Leetcode/tree/master/3633-maximize-the-number-of-target-nodes-after-connecting-trees-i) |
@@ -555,4 +561,8 @@ This repository serves as a personal project showcasing the problems that I've c
 |  |
 | ------- |
 | [3577-count-the-number-of-computer-unlocking-permutations](https://github.com/me9ded/Project_Leetcode/tree/master/3577-count-the-number-of-computer-unlocking-permutations) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/me9ded/Project_Leetcode/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
