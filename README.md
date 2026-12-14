@@ -215,6 +215,7 @@ This repository serves as a personal project showcasing the problems that I've c
 | [3753-maximum-difference-between-even-and-odd-frequency-i](https://github.com/me9ded/Project_Leetcode/tree/master/3753-maximum-difference-between-even-and-odd-frequency-i) |
 | [3761-maximum-difference-between-even-and-odd-frequency-ii](https://github.com/me9ded/Project_Leetcode/tree/master/3761-maximum-difference-between-even-and-odd-frequency-ii) |
 | [3768-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/me9ded/Project_Leetcode/tree/master/3768-check-if-digits-are-equal-in-string-after-operations-i) |
+| [3884-first-matching-character-from-both-ends](https://github.com/me9ded/Project_Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |
@@ -466,6 +467,7 @@ This repository serves as a personal project showcasing the problems that I've c
 | [2497-maximum-matching-of-players-with-trainers](https://github.com/me9ded/Project_Leetcode/tree/master/2497-maximum-matching-of-players-with-trainers) |
 | [2699-count-the-number-of-fair-pairs](https://github.com/me9ded/Project_Leetcode/tree/master/2699-count-the-number-of-fair-pairs) |
 | [3683-find-the-lexicographically-largest-string-from-the-box-i](https://github.com/me9ded/Project_Leetcode/tree/master/3683-find-the-lexicographically-largest-string-from-the-box-i) |
+| [3884-first-matching-character-from-both-ends](https://github.com/me9ded/Project_Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
